@@ -1,0 +1,15 @@
+ASCENT LABS - COMPLETE TASKS 1 TO 8 WEBSITE
+
+WINDOWS QUICK START
+1. Extract the full ZIP file.
+2. Open the extracted Ascent_Labs_Complete_Project folder.
+3. Double-click run_website.bat.
+4. Open http://127.0.0.1:8000 in your browser.
+5. Keep the terminal window open while using the website.
+
+Tasks 1 to 7 work without any API key. Task 6 needs an internet connection
+for live weather. Task 8 needs your own Gemini API key in a private .env file.
+See README.md for setup and security instructions.
+
+The separate Python programs are in python_tasks/. Sample terminal outputs
+for Tasks 7 and 8 are in samples/.

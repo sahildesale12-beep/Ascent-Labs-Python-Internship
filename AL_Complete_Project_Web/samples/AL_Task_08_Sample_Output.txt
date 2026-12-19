@@ -1,0 +1,32 @@
+ASCENT LABS - TASK 8: YOUR FIRST AI BOT (OPTIONAL BONUS)
+=======================================================
+
+Example conversation (the actual AI wording will vary):
+
+====================================================
+             YOUR FIRST AI BOT
+====================================================
+Chat with Gemini. Type /clear to clear the conversation,
+/help for commands, or exit to close the chatbot.
+
+You: What is Python in simple words?
+
+Bot: Python is a programming language. It lets you give a computer
+instructions using code that is designed to be readable and easy to learn.
+
+You: Can you give me one beginner project idea?
+
+Bot: Try a simple expense tracker. Let a user enter each expense,
+store the amount and category, and show the total spent.
+
+You: /clear
+Bot: Conversation cleared. What would you like to talk about?
+
+You: exit
+Bot: See you next time!
+
+IMPORTANT:
+- This is an example transcript, not a recorded live API response.
+- A real response requires your own Gemini API key and an internet connection.
+- Create a key in Google AI Studio, add it to the local .env file, and never
+  upload that .env file or paste your key into a public repository.
